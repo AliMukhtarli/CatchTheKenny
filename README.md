@@ -1,47 +1,52 @@
 # Catch The Kenny
 
-Catch The Kenny is a simple Android game developed with Java. The goal is to tap Kenny as many times as possible before the timer runs out.
+Catch The Kenny is a small Android game. Kenny moves to a random cell, and the player taps him to score before a 10-second timer ends.
 
 ## Features
 
-- 10-second gameplay timer
-- Randomly changing Kenny position
-- Score tracking
-- Tap-based gameplay
-- Automatic game-over state when the timer ends
-- Option to restart the game
+- 10-second round
+- Kenny changes position every 500 milliseconds
+- Score increases on a successful tap
+- The round stops when the timer ends
+- The player can start again
 
 ## Technologies
 
 - Java
 - Android SDK
-- AndroidX
+- GridLayout
 - ConstraintLayout
 - Material Components
-- GridLayout
-- Handler
-- CountDownTimer
+- `CountDownTimer` and `Handler`
 
-## How It Works
+The module compiles with Java 11.
 
-1. Start the game.
-2. Kenny appears at a random position on the screen.
-3. Kenny changes position every 500 milliseconds.
-4. Tap Kenny to increase your score.
-5. The game lasts for 10 seconds.
-6. When the timer ends, the game stops and the player can restart it.
-
-## Getting Started
-
-### Requirements
+## Requirements
 
 - Android Studio
 - JDK 11
 - Android SDK
 
-### Installation
-
-1. Clone the repository:
+## Installation
 
 ```bash
 git clone https://github.com/AliMukhtarli/CatchTheKenny.git
+cd CatchTheKenny
+```
+
+Open the folder in Android Studio, sync Gradle, and run the `app` configuration.
+
+## Usage
+
+1. Start a round.
+2. Tap Kenny as he moves.
+3. When the timer ends, read the score and start again.
+
+## Project structure
+
+```text
+app/              Android application module
+gradle/           Gradle wrapper
+build.gradle
+settings.gradle
+```
